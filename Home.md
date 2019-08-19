@@ -17,8 +17,42 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
 
 ## Goals Achieved during GSoC 19
 
- - Added Customer Details:
+ - ### Added Customer Details:
       - As the app is meant to serve the clients there should be a page where the client is able to review all his/hers details and all the accounts they have like Deposit and Loan.
       - Identification Cards
       - Identification Card Details
       - Photo of Identification Cards
+      - Current Status
+      - Recent Activities
+   #### Screenshots
+<p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/Screenshot_20190818-213855.jpg" alt="CustomerDetails" solid width = "200">
+
+---
+
+<p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/Screenshot_20190818-213926.jpg" alt="CustomerDetails_1" solid width = "200">
+
+---
+<p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/Screenshot_20190818-213932.jpg" alt="CustomerDetails_2" solid width = "200">
+
+---
+
+<p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/Screenshot_20190818-213938.jpg" alt="CustomerDetails_3" solid width = "200">
+
+---
+
+<p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/Screenshot_20190818-213948.jpg" alt="CustomerDetails_4" solid width = "200">
+
+---
+[Pull Request for Customer Details](https://github.com/openMF/mifos-mobile-cn/pull/40)
+
+ - ### Migration to Android X:
+   - As the google libraries have been re branded by google to Andorid Jetpack it is was necessary to migrate the project to Android X. I have updated all the current dependencies in the project and have also done the migration and have fixed all the errors that was invoked during the migration.
+
+[Pull Request for Android X migration](https://github.com/openMF/mifos-mobile-cn/pull/42)
+
+
