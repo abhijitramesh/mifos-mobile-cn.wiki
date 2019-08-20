@@ -62,12 +62,20 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
 <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/59614137-c1aec600-913d-11e9-8de4-7bd245a86bb1.png" alt="Review" solid width = "200">
 
+---
+
 <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/59614139-c1aec600-913d-11e9-9a4c-c781d4806836.png" alt="Review_1" solid width = "200">
 
-[Pull request for Loan Review](https://github.com/openMF/mifos-mobile-cn/pull/43)
+#### [Pull request for Loan Review](https://github.com/openMF/mifos-mobile-cn/pull/43)
 
+---
+  - ### Customer Profile Page:
+     - The customer is able to give a profile picture while creating his/her account, which they are able to view from the customer details page by clicking on the picture that appears on top of the screen.
+<p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/photo_2019-08-21_01-02-32.jpg" alt="Profile Page" solid width = "200">
 
+#### [Pull Request for Customer Profile](https://github.com/openMF/mifos-mobile-cn/pull/45)
 ---
  - ### Added recent transactions:
     - The customer can view all there the recent transactions from the app by clicking on the recent transactions from home screen.
@@ -85,4 +93,80 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/photo_2019-08-20_03-39-18.jpg" alt="Products" solid width = "200">
 
 #### [Pull request for Products](https://github.com/openMF/mifos-mobile-cn/pull/49)
+---
+
+  - ### Code clean up and warning
+       - After migrating to Android X there were several warning and boilerplate code,this was mostly fixed.
+
+#### [Pull request for code cleanup and warnings](https://github.com/openMF/mifos-mobile-cn/pull/50)
+
+---
+
+  - ### DataManager for Customer and Identifier
+       - Initially the app was made based by using a fake data-layer since the server was not up for using the data for development, the implementation to fetch the data from the API and manage it for use in the app has been implemented on Customer and Identifier features.
+
+#### [Pull request for datamanager Customer and Identifier](https://github.com/openMF/mifos-mobile-cn/pull/53)
+
+---
+
+   - ### Loan Details
+        - The Customer is able to view the details of his/hers loan account by clicking on the account from the Loan account screen.
+        - View planned payments
+        - View Debt Income Report
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/Loandetails.jpg" alt="Loan_Details" solid width = "200">
+
+---
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/LoanDetails_1.jpg" alt="Loan_Details_1" solid width = "200">
+
+---
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/LoanDetails_2.jpg" alt="Loan_Details_2" solid width = "200">
+
+---
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/LoanDetails_3.jpg" alt="Loan_Details_3" solid width = "200">
+
+#### [Pull request for Loan Details](https://github.com/openMF/mifos-mobile-cn/pull/55)
+---
+
+   - ### Deposit Details
+      - The Customer can view the details of the deposit accounts by selecting their deposit account.
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/DepositDetails.jpg" alt="Loan_Details_3" solid width = "200">
+ 
+#### [Pull request for Deposit Details](https://github.com/openMF/mifos-mobile-cn/pull/57)
+
+---
+
+- ### Gitter channel and Travis
+   - Since the app requires a separate channel for developer communication,
+I have added the shield for it on the README.md file along with the shield which shows the status of Travis build.
+
+#### [Pull request for Gitter channel and Travis Shields](https://github.com/openMF/mifos-mobile-cn/pull/61)
+---
+
+- ### About Us
+    - Added About us page which contains the details of Open-Source Licences and Mifos Private Policies 
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/AboutUs.jpg" alt="AboutUs" solid width = "200">
+
+---
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/AboutUs_1.jpg" alt="AboutUs" solid width = "200">
+
+---
+
+  <p align="center">
+  <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/AboutUs_3.jpg" alt="AboutUs" solid width = "200">
+
+#### [Pull request for About Us feature](https://github.com/openMF/mifos-mobile-cn/pull/63)
+
 ---
