@@ -11,7 +11,7 @@ To speed the elimination of poverty by coordinating a global community that buil
 
 ## GSoC Project
 
-I would like to thank [Edward Cable](https://github.com/edcable) [Rajan Maurya](https://github.com/therajanmaurya) and [Abhilash G](https://github.com/AbhilashG97)
+I would like to thank [Edward Cable](https://github.com/edcable) [Rajan Maurya](https://github.com/therajanmaurya) and [Abhilash G](https://github.com/AbhilashG97) for their support and guidance throughout the last 3 months
 
 The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://github.com/abhijitramesh/mifos-mobile-cn) which is a client facing app that uses the fineract-cn services as backend for providing mobile banking services for the customers. The client would be able to view all details of his banks account like deposit and loan accounts and also do transactions with this app. Thus the app brings the customers one step closer to open banking.
 
