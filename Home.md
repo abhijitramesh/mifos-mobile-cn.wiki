@@ -67,7 +67,7 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
 <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/59614139-c1aec600-913d-11e9-9a4c-c781d4806836.png" alt="Review_1" solid width = "200">
 
-#### [Pull request for Loan Review](https://github.com/openMF/mifos-mobile-cn/pull/43)
+#### [Pull Request for Loan Review](https://github.com/openMF/mifos-mobile-cn/pull/43)
 
 ---
   - ### Customer Profile Page:
@@ -77,7 +77,7 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
 
 #### [Pull Request for Customer Profile](https://github.com/openMF/mifos-mobile-cn/pull/45)
 ---
- - ### Added recent transactions:
+ - ### Added Recent transactions:
     - The customer can view all there the recent transactions from the app by clicking on the recent transactions from home screen.
 
 <p align="center">
@@ -92,20 +92,20 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
 <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/photo_2019-08-20_03-39-18.jpg" alt="Products" solid width = "200">
 
-#### [Pull request for Products](https://github.com/openMF/mifos-mobile-cn/pull/49)
+#### [Pull Request for Products](https://github.com/openMF/mifos-mobile-cn/pull/49)
 ---
 
   - ### Code clean up and warning
        - After migrating to Android X there were several warning and boilerplate code,this was mostly fixed.
 
-#### [Pull request for code cleanup and warnings](https://github.com/openMF/mifos-mobile-cn/pull/50)
+#### [Pull Request for code cleanup and warnings](https://github.com/openMF/mifos-mobile-cn/pull/50)
 
 ---
 
   - ### DataManager for Customer and Identifier
        - Initially the app was made based by using a fake data-layer since the server was not up for using the data for development, the implementation to fetch the data from the API and manage it for use in the app has been implemented on Customer and Identifier features.
 
-#### [Pull request for datamanager Customer and Identifier](https://github.com/openMF/mifos-mobile-cn/pull/53)
+#### [Pull Request for datamanager Customer and Identifier](https://github.com/openMF/mifos-mobile-cn/pull/53)
 
 ---
 
@@ -131,7 +131,7 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
   <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/LoanDetails_3.jpg" alt="Loan_Details_3" solid width = "200">
 
-#### [Pull request for Loan Details](https://github.com/openMF/mifos-mobile-cn/pull/55)
+#### [Pull Request for Loan Details](https://github.com/openMF/mifos-mobile-cn/pull/55)
 ---
 
    - ### Deposit Details
@@ -140,7 +140,7 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
   <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/DepositDetails.jpg" alt="Loan_Details_3" solid width = "200">
  
-#### [Pull request for Deposit Details](https://github.com/openMF/mifos-mobile-cn/pull/57)
+#### [Pull Request for Deposit Details](https://github.com/openMF/mifos-mobile-cn/pull/57)
 
 ---
 
@@ -148,7 +148,7 @@ The project that I worked on during GSoC 2019 is [mifos-mobile-cn](https://githu
    - Since the app requires a separate channel for developer communication,
 I have added the shield for it on the README.md file along with the shield which shows the status of Travis build.
 
-#### [Pull request for Gitter channel and Travis Shields](https://github.com/openMF/mifos-mobile-cn/pull/61)
+#### [Pull Request for Gitter channel and Travis shields](https://github.com/openMF/mifos-mobile-cn/pull/61)
 ---
 
 - ### About Us
@@ -167,6 +167,6 @@ I have added the shield for it on the README.md file along with the shield which
   <p align="center">
   <img title="" src="https://github.com/abhijitramesh/Pictures/blob/master/AboutUs_3.jpg" alt="AboutUs" solid width = "200">
 
-#### [Pull request for About Us feature](https://github.com/openMF/mifos-mobile-cn/pull/63)
+#### [Pull Request for About Us feature](https://github.com/openMF/mifos-mobile-cn/pull/63)
 
 ---
